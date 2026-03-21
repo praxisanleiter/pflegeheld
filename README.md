@@ -1,7 +1,7 @@
 # 🩺 Pflegeheld
 
 > **Wir lernen bis alle Finger gleich lang sind.**  
-> Ein Lernspiel für Pflegeazubis — entwickelt mit 💛 für das DRK SST Bawinkel
+> Ein Lernspiel für Pflegeazubis — entwickelt mit 💛  vielen dank an die DRK SST Bawinkel
 
 ---
 
